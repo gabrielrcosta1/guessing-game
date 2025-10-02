@@ -1,3 +1,3 @@
-module primeiro-projeto
+module guessing-game
 
 go 1.25.1
